@@ -1,0 +1,55 @@
+﻿SQLite database connected: ./data/shikhshapath.db
+node : C:\Users\hardi\Downloa
+ds\ShikhshaPath\app\server\sr
+c\routes\chatbot.routes.js:20
+6
+At line:1 char:1
++ node index.js 2>&1 | 
+Out-File -Encoding utf8 
+out.txt
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (C:\User  
+  s\hardi\...t.routes.js:2   
+ 06:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+          res.write(`data: 
+${JSON.stringify({ text: 
+word + ' ' })}\n\n');
+
+SyntaxError: missing ) after 
+argument list
+    at wrapSafe (node:interna
+l/modules/cjs/loader:1486:18)
+    at Module._compile (node:
+internal/modules/cjs/loader:1
+528:20)
+    at Object..js (node:inter
+nal/modules/cjs/loader:1706:1
+0)
+    at Module.load (node:inte
+rnal/modules/cjs/loader:1289:
+32)
+    at Function._load (node:i
+nternal/modules/cjs/loader:11
+08:12)
+    at 
+TracingChannel.traceSync (nod
+e:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:i
+nternal/modules/cjs/loader:22
+0:24)
+    at Module.require (node:i
+nternal/modules/cjs/loader:13
+11:12)
+    at require (node:internal
+/modules/helpers:136:16)
+    at Object.<anonymous> (C:
+\Users\hardi\Downloads\Shikhs
+haPath\app\server\src\app.js:
+15:23)
+
+Node.js v22.14.0

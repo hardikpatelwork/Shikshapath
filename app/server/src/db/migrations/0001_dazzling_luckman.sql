@@ -1,0 +1,1 @@
+ALTER TABLE `exam_attempts` ADD `mock_test_phase` text DEFAULT 'mcq';

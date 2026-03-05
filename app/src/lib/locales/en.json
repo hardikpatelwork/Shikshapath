@@ -1,0 +1,107 @@
+{
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "save": "Save",
+        "cancel": "Cancel",
+        "submit": "Submit",
+        "back": "Back",
+        "next": "Next",
+        "previous": "Previous",
+        "search": "Search",
+        "filter": "Filter",
+        "delete": "Delete",
+        "edit": "Edit",
+        "view": "View",
+        "close": "Close",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No"
+    },
+    "auth": {
+        "login": "Login",
+        "logout": "Logout",
+        "register": "Register",
+        "email": "Email",
+        "password": "Password",
+        "forgotPassword": "Forgot Password?",
+        "dontHaveAccount": "Don't have an account?",
+        "alreadyHaveAccount": "Already have an account?",
+        "signIn": "Sign In",
+        "signUp": "Sign Up"
+    },
+    "nav": {
+        "home": "Home",
+        "dashboard": "Dashboard",
+        "subjects": "Subjects",
+        "exam": "Exam",
+        "mockTest": "Mock Test",
+        "chatbot": "AI Chatbot",
+        "analytics": "Analytics",
+        "bookmarks": "Bookmarks",
+        "profile": "Profile",
+        "leaderboard": "Leaderboard",
+        "pastPapers": "Past Papers",
+        "admin": "Admin"
+    },
+    "dashboard": {
+        "welcome": "Welcome",
+        "streak": "Day Streak",
+        "continueLearning": "Continue Learning",
+        "recentActivity": "Recent Activity",
+        "yourProgress": "Your Progress"
+    },
+    "subjects": {
+        "selectSubject": "Select Subject",
+        "physics": "Physics",
+        "chemistry": "Chemistry",
+        "maths": "Mathematics",
+        "biology": "Biology",
+        "commerce": "Commerce",
+        "arts": "Arts"
+    },
+    "exam": {
+        "startExam": "Start Exam",
+        "submitAnswer": "Submit Answer",
+        "nextQuestion": "Next Question",
+        "previousQuestion": "Previous Question",
+        "timeRemaining": "Time Remaining",
+        "question": "Question",
+        "of": "of",
+        "correct": "Correct",
+        "incorrect": "Incorrect",
+        "viewResult": "View Result"
+    },
+    "mockTest": {
+        "title": "Mock Test",
+        "generatePaper": "Generate Paper",
+        "fullTest": "Full Test (100 Marks)",
+        "miniTest": "Mini Test",
+        "selectScope": "Select Scope",
+        "chapter": "Chapter",
+        "unit": "Unit",
+        "subject": "Subject"
+    },
+    "chatbot": {
+        "title": "AI Doubt Solver",
+        "askQuestion": "Ask a question...",
+        "send": "Send",
+        "typing": "AI is thinking..."
+    },
+    "profile": {
+        "title": "Profile",
+        "fullName": "Full Name",
+        "email": "Email",
+        "mobile": "Mobile",
+        "school": "School",
+        "district": "District",
+        "medium": "Medium",
+        "stream": "Stream"
+    },
+    "admin": {
+        "dashboard": "Admin Dashboard",
+        "questionBank": "Question Bank",
+        "students": "Students",
+        "analytics": "Analytics"
+    }
+}

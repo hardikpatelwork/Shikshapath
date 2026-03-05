@@ -1,0 +1,107 @@
+{
+    "common": {
+        "loading": "લોડ થઈ રહ્યું છે...",
+        "error": "એક ત્રુટિ થઈ",
+        "save": "સેવ",
+        "cancel": "રદ",
+        "submit": "સબમિટ",
+        "back": "પાછું",
+        "next": "આગળ",
+        "previous": "પહેલાં",
+        "search": "શોધ",
+        "filter": "ફિલ્ટર",
+        "delete": "કાઢી નાખો",
+        "edit": "સંપાદિત",
+        "view": "જોવું",
+        "close": "બંધ",
+        "confirm": "પુષ્ટિ",
+        "yes": "હા",
+        "no": "ના"
+    },
+    "auth": {
+        "login": "લોગિન",
+        "logout": "લોગઆઉટ",
+        "register": "નોંધણી",
+        "email": "ઈમેલ",
+        "password": "પાસવર્ડ",
+        "forgotPassword": "પાસવર્ડ ભૂલી ગયા?",
+        "dontHaveAccount": "એકાઉન્ટ નથી?",
+        "alreadyHaveAccount": "પહેલેથી એકાઉન્ટ છે?",
+        "signIn": "સાઇન ઇન",
+        "signUp": "સાઇન અપ"
+    },
+    "nav": {
+        "home": "હોમ",
+        "dashboard": "ડૅશબોર્ડ",
+        "subjects": "વિષયો",
+        "exam": "પરીક્ષા",
+        "mockTest": "મોક ટેસ્ટ",
+        "chatbot": "AI ચેટબોટ",
+        "analytics": "એનાલિટિક્સ",
+        "bookmarks": "બુકમાર્ક",
+        "profile": "પ્રોફાઇલ",
+        "leaderboard": "લીડરબોર્ડ",
+        "pastPapers": "પાસ્ટ પેપર્સ",
+        "admin": "એડમિન"
+    },
+    "dashboard": {
+        "welcome": "સ્વાગત",
+        "streak": "દિવસની સ્ટ્રીક",
+        "continueLearning": "શીખવાનું ચાલુ રાખો",
+        "recentActivity": "તાજી પ્રવૃત્તિ",
+        "yourProgress": "તમારી પ્રગતિ"
+    },
+    "subjects": {
+        "selectSubject": "વિષય પસંદ કરો",
+        "physics": "ભૌતિકવિજ્ઞાન",
+        "chemistry": "રસાયણવિજ્ઞાન",
+        "maths": "ગણિત",
+        "biology": "જીવવિજ્ઞાન",
+        "commerce": "વાણિજ્ય",
+        "arts": "કલા"
+    },
+    "exam": {
+        "startExam": "પરીક્ષા શરૂ કરો",
+        "submitAnswer": "જવાબ સબમિટ કરો",
+        "nextQuestion": "આગળનો પ્રશ્ન",
+        "previousQuestion": "પહેલાનો પ્રશ્ન",
+        "timeRemaining": "સમય બાકી",
+        "question": "પ્રશ્ન",
+        "of": "of",
+        "correct": "સાચું",
+        "incorrect": "ખોટું",
+        "viewResult": "પરિણામ જોવો"
+    },
+    "mockTest": {
+        "title": "મોક ટેસ્ટ",
+        "generatePaper": "પેપર જનરેટ કરો",
+        "fullTest": "ફુલ ટેસ્ટ (100 માર્ક)",
+        "miniTest": "મિની ટેસ્ટ",
+        "selectScope": "સ્કોપ પસંદ કરો",
+        "chapter": "પ્રકરણ",
+        "unit": "એકમ",
+        "subject": "વિષય"
+    },
+    "chatbot": {
+        "title": "AI શંકા સોલ્વર",
+        "askQuestion": "પ્રશ્ન પૂછો...",
+        "send": "મોકલો",
+        "typing": "AI વિચારી રહ્યું છે..."
+    },
+    "profile": {
+        "title": "પ્રોફાઇલ",
+        "fullName": "પૂરું નામ",
+        "email": "ઈમેલ",
+        "mobile": "મોબાઈલ",
+        "school": "શાળા",
+        "district": "જિલ્લો",
+        "medium": "માધ્યમ",
+        "stream": "પ્રવાહ"
+    },
+    "admin": {
+        "dashboard": "એડમિન ડૅશબોર્ડ",
+        "questionBank": "પ્રશ્ન બૅંક",
+        "students": "વિદ્યાર્થીઓ",
+        "analytics": "એનાલિટિક્સ"
+    }
+}
